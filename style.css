@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+.form input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.task-container {
+    margin-top: 20px;
+}
+
+.task-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    width: 300px;
+}
+
+.task-card h3 {
+    margin: 0;
+}
